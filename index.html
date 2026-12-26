@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b11">
+  <title>Stormlight — Animated Phone Wallpaper</title>
+  <meta name="description" content="A seamless 1080 × 2400 live wallpaper: a sunlit alpine peak wrapped in drifting cloud, valley mist, and slow-moving light.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b11'/%3E%3Cpath d='M10 48 26 20l8 14 5-8 15 22H10Z' fill='none' stroke='%23f2b56b' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Stormlight home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M2.5 19 9.2 7.2l3.4 5.6 2.1-3.1L21.5 19h-19Z"/>
+        <path d="m7.2 10.9 1.9 1.6 1.5-2.4"/>
+      </svg>
+      <span>Stormlight</span>
+    </a>
+    <a class="repo-link" href="https://github.com/IeatThreadrippersForBreakfast86/storm-peak-phone-wallpaper" target="_blank" rel="noreferrer">Source on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Animated phone wallpaper</p>
+        <h1>A storm held<br><em>in slow motion.</em></h1>
+        <p class="lede">A sunlit alpine peak wrapped in drifting cloud. Mist pours through the valley, light breathes across the rock, and the camera moves just enough to make the whole scene feel alive.</p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="output/storm-peak-wallpaper-1080x2400.mp4" download="storm-peak-wallpaper-1080x2400.mp4">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 19h16"/></svg>
+            <span>Download wallpaper</span>
+            <span class="btn-meta">1080 × 2400</span>
+          </a>
+          <a class="btn btn-ghost" href="output/cover.jpg" download="storm-peak-wallpaper-cover.jpg">Save the still</a>
+        </div>
+
+        <dl class="specs">
+          <div><dt>Loop</dt><dd>15 s · seamless</dd></div>
+          <div><dt>Format</dt><dd>H.264 MP4 · silent</dd></div>
+          <div><dt>Frame rate</dt><dd>30 fps</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual">
+        <div class="phone" id="phone">
+          <div class="phone-screen">
+            <video id="wallpaper" src="output/storm-peak-wallpaper-1080x2400.mp4" poster="output/cover.jpg" loop muted playsinline preload="auto" aria-label="Looping preview of the Stormlight phone wallpaper"></video>
+            <div class="island" aria-hidden="true"></div>
+            <button class="play-toggle" id="playToggle" type="button" aria-label="Pause preview" aria-pressed="false">
+              <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
+              <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2Z"/></svg>
+            </button>
+          </div>
+        </div>
+        <p class="phone-caption"><span class="live-dot" aria-hidden="true"></span> Live preview <span class="sep" aria-hidden="true">·</span> 15 s loop</p>
+      </div>
+    </section>
+
+    <section class="motion" aria-labelledby="motion-title">
+      <div class="section-head">
+        <p class="eyebrow">What moves</p>
+        <h2 id="motion-title">Small motions, one living frame.</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="card-no">01</span>
+          <h3>Cloud ribbons</h3>
+          <p>Billows slide across the summit while the cloud bank curls and churns around the sunlit face.</p>
+        </article>
+        <article class="card">
+          <span class="card-no">02</span>
+          <h3>Valley mist</h3>
+          <p>Two layers of cool fog drift in opposite directions between the dark ridge and the forested slope.</p>
+        </article>
+        <article class="card">
+          <span class="card-no">03</span>
+          <h3>Light &amp; shadow</h3>
+          <p>Cloud shadows pass over the lit rock. The gold glow breathes, soft sunbeams spill from the right, and the camera eases in and out.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="setup" aria-labelledby="setup-title">
+      <div class="setup-copy">
+        <p class="eyebrow">Use it on your phone</p>
+        <h2 id="setup-title">From download to lock screen.</h2>
+      </div>
+      <ol class="steps">
+        <li>
+          <span aria-hidden="true">1</span>
+          <div>
+            <h3>Download the MP4</h3>
+            <p>Save it to your phone’s Files or Downloads folder. Use the still JPG if you want a matching static frame.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">2</span>
+          <div>
+            <h3>Choose it as a live wallpaper</h3>
+            <p>On Android, use the built-in video wallpaper option in Wallpaper settings or a live-wallpaper app. On iPhone, a live-wallpaper app can turn the clip into a Live Photo.</p>
+          </div>
+        </li>
+        <li>
+          <span aria-hidden="true">3</span>
+          <div>
+            <h3>Turn looping on</h3>
+            <p>The clip has no audio and loops cleanly, so it can repeat all day without a visible jump.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Stormlight · A portrait scene created for this wallpaper. All motion layers are generated by the included Python script.</p>
+    <a href="https://github.com/IeatThreadrippersForBreakfast86/storm-peak-phone-wallpaper" target="_blank" rel="noreferrer">View the repository <span aria-hidden="true">↗</span></a>
+  </footer>
+
+  <script>
+    (() => {
+      const video = document.getElementById("wallpaper");
+      const button = document.getElementById("playToggle");
+      const phone = document.getElementById("phone");
+      const sync = () => {
+        const paused = video.paused;
+        button.setAttribute("aria-label", paused ? "Play preview" : "Pause preview");
+        button.setAttribute("aria-pressed", String(paused));
+        phone.classList.toggle("is-paused", paused);
+      };
+      const toggle = async (event) => {
+        event?.stopPropagation();
+        if (video.paused) {
+          try { await video.play(); } catch (_) { /* The poster stays visible. */ }
+        } else {
+          video.pause();
+        }
+        sync();
+      };
+      video.muted = true;
+      button.addEventListener("click", toggle);
+      video.addEventListener("click", toggle);
+      video.addEventListener("play", sync);
+      video.addEventListener("pause", sync);
+      video.addEventListener("loadeddata", sync);
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const attempt = video.play();
+        if (attempt) attempt.catch(() => {});
+      }
+      sync();
+    })();
+  </script>
+</body>
+</html>
